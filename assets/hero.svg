@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tech Event Platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0A0E14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00FF9C"/>
+      <stop offset="50%" stop-color="#00B4FF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#00B4FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0A0E14" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font: 800 54px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1px; }
+      .sub { font: 500 19px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #CBD5E1; }
+      .pill { font: 600 12px 'Consolas', 'Courier New', monospace; fill: #00FF9C; }
+      .term { font: 600 14px 'Consolas', 'Courier New', monospace; fill: #E2E8F0; }
+      .flow { stroke-dasharray: 6 8; animation: dash 1.8s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      .node { animation: pulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: 0.6s; } .n3 { animation-delay: 1.2s; } .n4 { animation-delay: 1.8s; }
+      @keyframes pulse { 0%,100% { opacity: 0.4; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.2); } }
+      .scan { animation: scan 4.5s ease-in-out infinite; }
+      @keyframes scan { 0% { opacity: 0.35; } 50% { opacity: 0.9; } 100% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#bg)" stroke="#1F2A37" stroke-width="1.5"/>
+  <circle cx="600" cy="145" r="280" fill="url(#aura)">
+    <animate attributeName="r" values="240;300;240" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <g stroke="#00B4FF" stroke-width="1.6" fill="none" opacity="0.5">
+    <path class="flow" d="M60 75 C 160 45, 210 145, 290 125"/>
+    <path class="flow" d="M60 265 C 150 295, 210 195, 290 205"/>
+    <path class="flow" d="M1140 75 C 1040 45, 990 145, 910 125"/>
+    <path class="flow" d="M1140 265 C 1050 295, 990 195, 910 205"/>
+  </g>
+  <g>
+    <circle class="node" cx="60" cy="75" r="6" fill="#00FF9C"/>
+    <circle class="node n2" cx="60" cy="265" r="6" fill="#00B4FF"/>
+    <circle class="node n3" cx="1140" cy="75" r="6" fill="#818CF8"/>
+    <circle class="node n4" cx="1140" cy="265" r="6" fill="#00FF9C"/>
+  </g>
+
+  <text class="title" x="600" y="138" text-anchor="middle" fill="url(#accent)">Tech Event Platform</text>
+  <text class="sub" x="600" y="186" text-anchor="middle">Full-stack React event management and discovery portal</text>
+
+  <g>
+    <rect x="533.0" y="228" width="134" height="28" rx="14" fill="#111827" stroke="#00FF9C" stroke-opacity="0.45"/><text class="pill" x="600.0" y="246" text-anchor="middle">React</text>
+  </g>
+
+  <rect x="280" y="276" width="640" height="34" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text class="term" x="600" y="298" text-anchor="middle">&gt; git clone https://github.com/chilkotikartik/tech.git</text>
+  <rect class="scan" x="280" y="276" width="640" height="34" rx="8" fill="none" stroke="#00FF9C" stroke-opacity="0.4"/>
+</svg>
